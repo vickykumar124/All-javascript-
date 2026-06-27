@@ -1,0 +1,19 @@
+console.log("hello rabada");
+
+
+# console.log("before");
+# function fn(){
+#     console.log("i am fn")
+# }
+# fn()
+#  console.log("after");
+
+
+console.log("before");
+ setTimeout (fn, 2000);
+
+
+function fn() {
+    console.log("i am fn");
+}
+console.log("after");
